@@ -1,35 +1,46 @@
 # Streaming Dashboard
 
-A modern streaming discovery dashboard built using **Next.js 16**, **TypeScript**, and **TailwindCSS**. The project fetches movies and series data from the **OMDB API**, displays categorized rows, supports light/dark theme toggling, and allows users to maintain a **Watch Later** list using local storage.
+A modern streaming discovery platform built using **Next.js 16**, **TypeScript**, and **TailwindCSS**.
+The application fetches movies and series data from the **OMDB API**, displays categorized rows, supports theme toggling, and allows users to maintain a **Watch Later** list using local storage.
+
+---
+
+## 🌍 Live Demo
+
+🔗 **[https://chandan-streaming-dashboard.vercel.app/](https://chandan-streaming-dashboard.vercel.app/)**
+
+## 📦 GitHub Repository
+
+🔗 **[https://github.com/Saichandanyadav/chandan-streaming-dashboard](https://github.com/Saichandanyadav/chandan-streaming-dashboard)**
 
 ---
 
 ## 🚀 Features
 
-### **🎬 Movie & Series Discovery**
+### 🎬 Movie & Series Discovery
 
-* Displays movies and TV series based on predefined search categories.
-* Fetches metadata (title, poster, rating, etc.) from the OMDB API.
-* Optimized, deduplicated results.
+* Predefined movie & series categories
+* Fetches metadata from OMDB API
+* Automatic deduplication & optimized rendering
 
-### **🌗 Light & Dark Mode**
+### 🌗 Light & Dark Mode
 
-* Fully responsive theme toggle button.
-* User preference is stored in `localStorage`.
-* Text, background, and UI elements adapt correctly to theme.
+* Smooth light/dark theme switching
+* Theme preference stored in `localStorage`
+* All UI elements adapt instantly
 
-### **📝 Watch Later List**
+### 📝 Watch Later List
 
-* Add movies to a "Watch Later" list.
-* List is stored in `localStorage`.
-* Remove movies or clear the entire list.
-* Works across browser tabs with storage sync.
+* Add and remove movies from a personal list
+* Fully stored in `localStorage`
+* Syncs across tabs using browser storage events
 
-### **📱 Fully Responsive UI**
+### 📱 Fully Responsive
 
-* Mobile-friendly movie rows with horizontal scrolling.
-* Desktop layout with multiple categories.
-* Styled using TailwindCSS utility classes.
+* Clean mobile-first layout
+* Horizontal scrollable rows (mobile)
+* Multi-row desktop layout with category grouping
+* Styled with TailwindCSS
 
 ---
 
@@ -64,16 +75,17 @@ streaming-dashboard/
 
 ---
 
-## 🔑 Environment Variables
+## 🔑 Environment Setup
 
-Create a `.env.local` file:
+Create a **.env.local** file:
 
 ```
 OMDB_API_KEY=your_api_key_here
 NEXT_PUBLIC_OMDB_API_KEY=your_api_key_here
 ```
 
-Get your API key from: [https://www.omdbapi.com/](https://www.omdbapi.com/)
+Get an API key from:
+👉 [https://www.omdbapi.com/](https://www.omdbapi.com/)
 
 ---
 
@@ -84,7 +96,7 @@ npm install
 npm run dev
 ```
 
-Open the app at **[http://localhost:3000](http://localhost:3000)**
+Visit: **[http://localhost:3000](http://localhost:3000)**
 
 ---
 
@@ -99,21 +111,18 @@ npm run start
 
 ## 📌 Future Enhancements
 
-* Search bar for movies & series
-* Pagination support
-* User authentication
-* Favorites list with cloud storage
-* Animations & micro-interactions
+* Advanced movie search functionality
+* Pagination for large results
+* User login system
+* Cloud-based favorites syncing
+* Smooth animations & micro-interactions
+* Genre filters & sorting
 
 ---
 
 ## 👨‍💻 Developer
 
 **Sai Chandan**
+Full-stack Developer • Frontend Enthusiast • JavaScript Lover
 
-* Full-stack developer
-* Passionate about frontend design & modern JS frameworks
 
----
-
-If you want to extend this README (badges, screenshots, deployment guide), just tell me!
